@@ -1,0 +1,6 @@
+node_modules/
+.next/
+paints.json
+public/uploads/*
+!public/uploads/.gitkeep
+*.db
